@@ -11,6 +11,8 @@ class Carrera extends Model
     use HasFactory;
     protected $guarded = [];
     public function nrcs(): HasMany{
-        return $this->hasMany(NRC::class);
+        return $this->hasMany(Nrc::class,'id_car');
     }
+  
 }
+
